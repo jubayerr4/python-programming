@@ -15,5 +15,7 @@
 
 fruitList=["apple","banana"]
 name=input("enter your fruit name: ")
-fruitList.append(name)
+fruitList.append(name)  #item added in list 
 print(fruitList)
+
+#CODE END
