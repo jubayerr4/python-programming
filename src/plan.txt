@@ -1,7 +1,7 @@
-1.user theke input 
-input gulo ka store 
+1.user theke input input gulo ka store 
 input gulo ka eksathe rakhte hobeh
 sob information print
 
 #2
 list thakbe age thke..sei list e input dile ager list er stahe add hoye jabeh 
+
